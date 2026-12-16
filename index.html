@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXUS, a voice assistant you can teach</title>
+  <meta name="description" content="A voice and text assistant that understands English and Hinglish, shows how it decides, and learns your own commands.">
+  <meta name="theme-color" content="#e6e3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1626" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23241d38'/><circle cx='9' cy='22' r='4' fill='none' stroke='%23e8b84a' stroke-width='3'/><circle cx='23' cy='9' r='4' fill='none' stroke='%23e8b84a' stroke-width='3'/><path d='M9 22C12 33 25 24 23 9' fill='none' stroke='%23ff5c3d' stroke-width='3'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>NEXUS</h1>
+    <p>Say it your way. Watch where it goes.</p>
+    <label class="switch"><input type="checkbox" id="voice"> Read replies aloud</label>
+  </header>
+
+  <main>
+    <section class="talk" aria-label="Conversation">
+      <div class="log" id="log" role="log" aria-live="polite"></div>
+      <form class="ask" id="ask">
+        <input id="say" type="text" autocomplete="off" aria-label="Your request" placeholder="English or Hinglish">
+        <button type="button" id="mic" aria-pressed="false">Speak</button>
+        <button type="submit" class="send">Send</button>
+      </form>
+    </section>
+
+    <aside class="side">
+      <section class="board" id="board" aria-labelledby="board-title">
+        <h2 id="board-title">The switchboard</h2>
+        <div class="sockets" id="sockets"></div>
+        <div class="you"><i class="jack" id="you"></i><span>You</span></div>
+        <svg class="cords" id="cords" aria-hidden="true"></svg>
+      </section>
+      <div class="about" id="about"></div>
+      <section class="kept" id="kept" aria-label="Saved things"></section>
+    </aside>
+  </main>
+  <noscript>NEXUS needs JavaScript.</noscript>
+</body>
+</html>
