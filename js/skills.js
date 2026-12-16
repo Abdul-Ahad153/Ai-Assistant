@@ -121,7 +121,8 @@ export const actions = {
     if (!word) return { text: "Which word should I explain?" };
     const data = await get(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
     if (!data) return { text: `I could not find ${word} in the dictionary.`, links: [["Search Google", google(`${word} meaning`)]] };
-    const meaning = data[0].meanings[0];
+    // The sense with the most definitions is usually the main one
+    const meaning = data[0].meanings.reduce((a, b) => (b.definitions.length > a.definitions.length ? b : a));
     const same = [...new Set(data[0].meanings.flatMap((m) => [...m.synonyms, ...m.definitions.flatMap((d) => d.synonyms || [])]))].slice(0, 4);
     return { text: `${titled(word)} (${meaning.partOfSpeech}): ${meaning.definitions[0].definition}${same.length ? ` Similar words: ${same.join(", ")}.` : ""}`, source: "dictionaryapi.dev" };
   },
