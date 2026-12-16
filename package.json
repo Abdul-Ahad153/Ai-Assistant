@@ -1,6 +1,6 @@
 {
-  "name": "nexus-assistant",
+  "name": "aa-assistant",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test tests/nexus.test.mjs" }
+  "scripts": { "test": "node --test tests/assistant.test.mjs" }
 }

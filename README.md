@@ -1,4 +1,4 @@
-# NEXUS
+# AA
 
 A voice and text assistant that understands English and Hinglish, shows you how it decides, and learns commands you teach it.
 
@@ -8,7 +8,7 @@ My first version matched about ten fixed phrases such as "open google". This one
 
 ## What makes it different
 
-- **You can see it think.** Every request draws a cord on a switchboard, from you to the skill that answers. Each reply says how sure NEXUS was.
+- **You can see it think.** Every request draws a cord on a switchboard, from you to the skill that answers. Each reply says how sure AA was.
 - **It asks when it is unsure.** If no skill is a clear match, it hangs thin cords to its three best guesses and lets you choose.
 - **You can correct it.** Press "Wrong skill?", pick the right socket, and it remembers for similar sentences.
 - **You can teach it.** "When I say study mode, play lofi and set a timer for 25 minutes" creates a command called "study mode".
@@ -49,7 +49,7 @@ your words ─> features ─> classifier ─> skill ─> reply
 3. **Corrections.** Sentences you have corrected are compared with new ones. A close match overrides the model.
 4. **Skills.** Plain code then reads the details, such as the city, the amount or the time, and does the job. The calculator has its own parser and never runs your text as code.
 
-NEXUS is not a large language model. It handles 15 kinds of request well and does not hold open conversations.
+AA is not a large language model. It handles 15 kinds of request well and does not hold open conversations.
 
 ### Does it understand?
 
@@ -58,9 +58,9 @@ I trained it on 2,416 phrases, then tested it on 120 phrases I wrote separately.
 | | Result |
 | --- | --- |
 | Right skill as first choice | 106 of 120 (88%) |
-| Acted on its own | 90 |
+| Acted on its own | 89 |
 | Acted on its own, wrongly | 3 |
-| Asked instead of acting | 30 |
+| Asked instead of acting | 31 |
 
 I wrote both sets myself, and I set the "ask" level after seeing these results. Expect somewhat lower numbers with other people's phrasing.
 

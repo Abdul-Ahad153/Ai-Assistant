@@ -3,7 +3,7 @@ import { Assistant, newMemory } from "./js/assistant.js";
 import { SKILLS } from "./js/skills.js";
 import { sayLength } from "./js/when.js";
 
-const KEY = "nexus-v1";
+const KEY = "aa-assistant-v1";
 const $ = (id) => document.getElementById(id);
 const log = $("log"), say = $("say"), mic = $("mic"), cords = $("cords");
 let assistant, memory, choosing = null;
@@ -254,7 +254,7 @@ function tick() {
       addReply({ text });
       setTimeout(() => speak(text), 1800);
     }
-    document.title = "Time is up · NEXUS";
+    document.title = "Time is up · AA";
     save();
     return;
   }
@@ -273,7 +273,7 @@ $("ask").addEventListener("submit", (e) => {
 mic.addEventListener("click", () => (Listener ? listen() : addReply({ text: "This browser cannot listen. Chrome and Edge can. Typing works everywhere." })));
 $("voice").addEventListener("change", (e) => { if (!e.target.checked) window.speechSynthesis?.cancel(); });
 addEventListener("resize", () => drawCords(false));
-addEventListener("focus", () => { document.title = "NEXUS, a voice assistant you can teach"; });
+addEventListener("focus", () => { document.title = "AA, a voice assistant you can teach"; });
 
 buildBoard();
 try {
@@ -289,5 +289,5 @@ try {
   document.fonts.ready.then(() => drawCords(false));
 } catch (error) {
   console.error(error);
-  addReply({ text: "NEXUS could not load its model. Refresh the page. If you opened the file directly, start a local server first (see the README)." });
+  addReply({ text: "AA could not load its model. Refresh the page. If you opened the file directly, start a local server first (see the README)." });
 }
