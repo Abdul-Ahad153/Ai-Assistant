@@ -1,0 +1,8 @@
+{
+  "training_phrases": 2416,
+  "test_phrases": 120,
+  "correct": 106,
+  "accuracy": 0.8833,
+  "acted": 90,
+  "acted_wrongly": 3
+}
