@@ -76,8 +76,8 @@ EXAMPLES = {
     "teach": """when i say {name} open {site}|when i say {name} play {song}|when i say {name} set a timer for {n} {unit} and open {site}|jab main bolu {name} to {site} kholo
         |jab main kahu {name} toh {song} chalao|learn a new command|teach you a new command|i want to teach you something|show my commands|what have i taught you|forget {name}|forget the command {name}
         |delete the routine {name}|{name} bhool jao|create a routine|make a shortcut called {name}|whenever i say {name} open {site}|if i say {name} play {song}|naya command sikho|meri commands dikhao""",
-    "chat": """hello|hi|hey|hey nexus|hello nexus|good morning|good evening|namaste|salaam|assalamualaikum|how are you|kaise ho|kya haal hai|thank you|thanks|shukriya|dhanyavaad|who are you|what is your name
-        |tum kaun ho|tumhara naam kya hai|who made you|kisne banaya tumhe|what can you do|help|help me|kya kya kar sakte ho|bye|goodbye|alvida|good night nexus|my name is rahul|call me sara|mera naam ahmed hai
+    "chat": """hello|hi|hey|hey aa|hello aa|good morning|good evening|namaste|salaam|assalamualaikum|how are you|kaise ho|kya haal hai|thank you|thanks|shukriya|dhanyavaad|who are you|what is your name
+        |tum kaun ho|tumhara naam kya hai|who made you|kisne banaya tumhe|what can you do|help|help me|kya kya kar sakte ho|bye|goodbye|alvida|good night aa|my name is rahul|call me sara|mera naam ahmed hai
         |you are awesome|great job|i love you|you are smart|well done|are you a robot|are you real|what's up|nice|ok|what's my name|mera naam kya hai|bahut badhiya|mast hai yaar|what are your skills|yaar sun""",
 }
 
@@ -96,8 +96,8 @@ TEST = {
     "define": "what's the meaning of benevolent|lucid ka matlab batao|define entropy|what does verbose mean|obsolete meaning in english|give me the definition of stoic|arrogant ka meaning kya hota hai|synonym for happy",
     "joke": "crack a joke|got something funny for me|ek mast joke suna de|i need a laugh|mood kharab hai hasa do|tell another one of your jokes|know any good jokes|chutkula suna yaar",
     "chance": "flip a coin for me|give me a random number from 1 to 50|throw a dice|heads ya tails|create a secure password|pizza or burger|toss kar do|pick between red and blue",
-    "teach": "when i say chill time play lofi beats|jab main bolu exam mode to timer lagao|what commands did i teach you|forget the gym time routine|whenever i say office open gmail|teach nexus a command|delete my chill time command|if i say lunch remind me in 30 minutes",
-    "chat": "hey there|kya chal raha hai|thanks a lot nexus|what all can you do|who built you|see you later|call me zoya|tu kaisa hai",
+    "teach": "when i say chill time play lofi beats|jab main bolu exam mode to timer lagao|what commands did i teach you|forget the gym time routine|whenever i say office open gmail|teach aa a command|delete my chill time command|if i say lunch remind me in 30 minutes",
+    "chat": "hey there|kya chal raha hai|thanks a lot aa|what all can you do|who built you|see you later|call me zoya|tu kaisa hai",
 }
 
 

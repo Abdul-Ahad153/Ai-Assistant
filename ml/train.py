@@ -20,7 +20,7 @@ SEED = 7
 COPIES = 14          # versions of each phrase that has slots
 L2 = 2e-4
 STEPS = 400
-ASK_BELOW = 0.35     # below this confidence NEXUS asks and does not act
+ASK_BELOW = 0.35     # below this confidence AA asks and does not act
 
 
 def features(text):
