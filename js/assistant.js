@@ -26,7 +26,7 @@ export class Assistant {
     return this.brain.think(text);
   }
 
-  // Returns [{ said, skill, ranked, reply }]. skill is null when NEXUS is not sure.
+  // Returns [{ said, skill, ranked, reply }]. skill is null when AA is not sure.
   async handle(text, inRoutine = false) {
     const routine = !inRoutine && this.findRoutine(text);
     if (routine) return this.handle(routine.steps, true);

@@ -48,7 +48,7 @@ const JOKES = [
 const pick = (items) => items[Math.floor(Math.random() * items.length)];
 const trim = (s) => s.replace(/^[\s,.:;-]+|[\s,.:;!?-]+$/g, "").replace(/\s+/g, " ");
 const strip = (text, ...patterns) => trim(patterns.reduce((s, p) => s.replace(p, " "), ` ${text} `));
-const POLITE = /\b(?:please|plz|pls|can you|could you|for me|bhai|yaar|zara|jaldi|hey nexus|nexus|abhi)\b/gi;
+const POLITE = /\b(?:please|plz|pls|can you|could you|for me|bhai|yaar|zara|jaldi|hey aa|hello aa|abhi)\b/gi;
 const titled = (s) => s.replace(/\b[a-z]/g, (c) => c.toUpperCase());
 
 async function get(url) {
@@ -301,7 +301,7 @@ export const actions = {
     const you = memory.name ? `, ${memory.name}` : "";
     if (/my name|mera naam/.test(s)) return { text: memory.name ? `You are ${memory.name}.` : "You have not told me yet. Say “my name is…”." };
     if (/what (?:all )?can you|help|kya kya|skills/.test(s)) return { text: "Fifteen things, one for each socket on the board. Press any socket to see what to say." };
-    if (/who (?:are|made|built)|your name|kaun ho|tumhara naam|banaya|robot|real/.test(s)) return { text: "I am NEXUS, a small assistant built by Abdul Ahad. I sort what you say into skills with a model that runs inside your browser." };
+    if (/who (?:are|made|built)|your name|kaun ho|tumhara naam|banaya|robot|real/.test(s)) return { text: "I am AA, a small assistant built by Abdul Ahad. I sort what you say into skills with a model that runs inside your browser." };
     if (/thank|shukriya|dhanyavaad/.test(s)) return { text: `Any time${you}.` };
     if (/bye|alvida|later|good night/.test(s)) return { text: `Bye${you}. Your list and commands will be here.` };
     if (/how are|kaise|kaisa|haal|what's up|chal raha/.test(s)) return { text: "All lines are clear. What do you need?" };
